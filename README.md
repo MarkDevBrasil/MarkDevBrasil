@@ -3,7 +3,7 @@
 ### Developer | Cybersecurity Enthusiast
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,bash,c,linux,arch,kali,git,github" />
+  <img src="https://skillicons.dev/icons?i=python,bash,linux,arch,kali,git,github" />
 </p>
 
 
